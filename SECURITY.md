@@ -16,6 +16,10 @@
 
 최신 정식판은 [GitHub Releases](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/latest)에서 확인할 수 있습니다. 검사 기록을 비교할 때는 사용 중인 패치 버전과 파일의 SHA-256을 먼저 확인해 주세요.
 
+### v2.1.1
+
+2026년 12월 10일 변경된 자체 Python 코드 4개를 개별 검사했습니다. **4개 모두 악성·의심 탐지 0건**이었습니다. 일부 엔진의 미지원·시간 초과·실패 결과도 기록했습니다. [파일별 검사 결과](README.md#v211-virustotal-검사-결과) · [설치 ZIP 두 개의 SHA-256](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/download/v2.1.1/SHA256SUMS.txt)
+
 ### v2.1.0
 
 2026년 11월 21일 공개 ZIP에 포함된 자막 EXE·DLL과 Python 스크립트 6개를 개별 검사했습니다. **8개 모두 VirusTotal 악성·의심 판정이 0건**이었습니다. 일부 엔진은 파일 형식을 지원하지 않거나 검사에 실패했습니다. [파일별 수치와 보고서](README.md#v210-virustotal-검사-결과) · [설치 ZIP 두 개의 SHA-256](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/download/v2.1.0/SHA256SUMS.txt)

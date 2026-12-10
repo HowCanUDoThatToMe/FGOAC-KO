@@ -1,7 +1,7 @@
 # FGO Arcade 한국어 패치
 
-> **[v2.1.0 한글패치 다운로드](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v2.1.0) · Three Colors 11.51**
-> 처음 설치할 때도, 기존 한글패치 2.0.0에서 업데이트할 때도 **설치 ZIP 두 개를 모두** 받으세요. 제작자 핫픽스 HF4와 한글 호환 보정(r2)이 포함되어 있습니다.
+> **[v2.1.1 한글패치 다운로드](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v2.1.1) · Three Colors 11.51**
+> 신규 설치와 기존 2.0.0·2.1.0 업데이트 모두 **설치 ZIP 두 개**를 받으세요. 제작자 누적 HF5와 한글 호환 보정이 포함되어 있습니다.
 > [설치 방법](#받기와-설치) · [마이룸 터치·인연 자막 시연 (MP4 · 1분 14초)](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/download/v2.1.0/myroom-touch-and-bond.mp4)
 
 > **구형 게임 11.00 이용자용 별도 추가 패치**
@@ -43,6 +43,7 @@ Fate/Grand Order Arcade의 텍스트와 화면 속 글자를 한국어로 옮기
 
 ## 무엇이 바뀌나요?
 
+- **v2.1.1:** 제작자 누적 HF5를 통합하고 전용 칭호 이미지 45장·인연 칭호 단어 2개, 터미널·퀘스트의 출격 확인창 02형과 NPC 난이도, Three Colors 이벤트 미션 1,486개의 제목·상세를 보완했습니다.
 - Three Colors의 한국어 로컬 플레이에서 서번트 119명의 마이룸 대사 1,164개(인연 771개·일반 터치 393개)에 실제 음성에 맞춰 한국어 자막을 표시합니다.
 - Three Colors의 개념예장 252장에 한국어 카드명을 추가해 목록과 상세 화면에 적용했습니다. 누적 1,422장입니다.
 - 게임의 번역 텍스트, 일부 실행 코드·서버 표시 문구와 한글 글꼴을 적용합니다.
@@ -60,11 +61,10 @@ Fate/Grand Order Arcade의 텍스트와 화면 속 글자를 한국어로 옮기
 | 항목 | 현재 기준 |
 | --- | --- |
 | 운영체제 | Windows 64비트. 모든 Windows 세부 버전의 호환성을 보증하지 않음 |
-| 게임 환경 | Three Colors / 내부 게임 11.51. 기존 update 1.10 / 내부 11.51에도 같은 설치기를 사용하며, 이 계열에는 2.0.0의 번역과 실행 방식을 적용 |
-| 파일 호환성 | 번역 차분과 Three Colors HF4는 지원되는 원본 파일을 확인합니다. 기존 update 1.10 계열은 런처의 실행 흐름과 서버 한글화 대상 함수도 확인합니다. |
-| 설치 검증 | Three Colors 원본에 신규 설치. 기존 2.0.0과 HF4·한글 호환 r2까지 적용한 2.0.0에서 업데이트 확인 |
-| 실제 실행 | 사용 중인 Three Colors에 최종 ZIP으로 설치한 뒤 게임 창이 입력에 응답하는 것까지 확인 |
-| 화면 검수 | 위 마이룸 영상은 개발 중 촬영한 시연. 최종판의 마이룸·개념예장 화면은 사용자 검수 대기 중이며, 다른 PC와 멀티플레이·방별 혼합 언어는 별도 확인 대상 |
+| 게임 환경 | Three Colors / 내부 게임 11.51. 기존 update 1.10 / 내부 11.51에는 2.0.0 기반 번역·실행 방식과 이번 출격 이미지 수정이 적용됩니다. |
+| 파일 호환성 | 번역 차분과 Three Colors HF5는 지원되는 원본 파일을 확인합니다. 기존 update 1.10 계열은 런처의 실행 흐름과 서버 한글화 대상 함수도 확인합니다. |
+| 설치 검증 | 초기 2.1.1의 10가지 설치 조합 검증과 최종 수정본의 동일 버전 업데이트 검증을 통과했습니다. 실사용 설치의 한국어 리소스 4,666개 및 개인 파일 5개를 대조했습니다. |
+| 화면 검수 | 2026-12-10 사용자 실사용 확인에서 출격창과 이벤트 미션이 정상 표시됐습니다. 개별 화면·미션 전체 검수 기록은 없으며 다른 PC·멀티플레이·방별 언어는 별도 확인 대상입니다. |
 | 알려진 제한 | 일부 부가 UI와 장식용 이벤트·스테이지 제목 이미지 등에 일본어가 남아 있음 |
 
 **게임 본체 11.00**(중국 배포본 1.00 또는 1.00 + 1.02)에서는 [11.00 전용 추가 패치](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/addon-11.00-v1.0.0)를 사용하세요. 중국어 전용·구형 런처의 구조 지원은 구형 게임 본체 전체의 지원을 뜻하지 않습니다. 기준 환경에는 영문 런처 자료도 함께 있었습니다. 모든 순정 1.10 배포본, 다른 패치와의 조합, Linux·Steam Deck, 공식 온라인 서비스에서의 작동을 보증하지 않습니다. 기존 개발용 패치 상태의 자동 이전은 지원 대상으로 확정되지 않았습니다.
@@ -80,13 +80,13 @@ Fate/Grand Order Arcade의 텍스트와 화면 속 글자를 한국어로 옮기
 
 ## 받기와 설치
 
-[v2.1.0 릴리스와 변경 사항](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v2.1.0) · [다운로드한 ZIP 확인용 SHA-256 목록](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/download/v2.1.0/SHA256SUMS.txt)
+[v2.1.1 릴리스와 변경 사항](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v2.1.1) · [다운로드한 ZIP 확인용 SHA-256 목록](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/download/v2.1.1/SHA256SUMS.txt)
 
-1. [`FGOAC-Korean-Offline-v2.1.0-1of2.zip`](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/download/v2.1.0/FGOAC-Korean-Offline-v2.1.0-1of2.zip)과 [`FGOAC-Korean-Offline-v2.1.0-2of2.zip`](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/download/v2.1.0/FGOAC-Korean-Offline-v2.1.0-2of2.zip)을 **둘 다** 받으세요. GitHub의 `Source code`는 설치에 사용하지 않습니다.
-2. 두 ZIP을 **게임 폴더 밖의 같은 새 폴더**에 풉니다. 하나의 `FGOAC-Korean-Offline-v2.1.0` 폴더 안에 `Start-KoreanPatch.cmd`, `engine`, `payload`가 함께 있는지 확인하세요.
+1. [`FGOAC-Korean-Offline-v2.1.1-1of2.zip`](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/download/v2.1.1/FGOAC-Korean-Offline-v2.1.1-1of2.zip)과 [`FGOAC-Korean-Offline-v2.1.1-2of2.zip`](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/download/v2.1.1/FGOAC-Korean-Offline-v2.1.1-2of2.zip)을 **둘 다** 받으세요. GitHub의 `Source code`는 설치에 사용하지 않습니다.
+2. 두 ZIP을 **게임 폴더 밖의 같은 새 폴더**에 풉니다. 하나의 `FGOAC-Korean-Offline-v2.1.1` 폴더 안에 `Start-KoreanPatch.cmd`, `engine`, `payload`가 함께 있는지 확인하세요.
 3. 게임·로컬 플랫폼·서버를 종료하고 세이브와 개인 설정을 백업하세요. 압축을 푸는 드라이브와 게임 드라이브에 여유 공간을 확보합니다.
 4. `Start-KoreanPatch.cmd`를 **우클릭 → 관리자 권한으로 실행**하고 **자료 검사**를 누릅니다.
-5. **게임 폴더 선택**에서 `App`과 `Server`가 함께 들어 있는 **게임 최상위 폴더**를 고릅니다. **설치 / 업데이트**를 누르고 완료 후 **상태 확인**에서 **2.1.0**을 확인하세요.
+5. **게임 폴더 선택**에서 `App`과 `Server`가 함께 들어 있는 **게임 최상위 폴더**를 고릅니다. **설치 / 업데이트**를 누르고 완료 후 **상태 확인**에서 **2.1.1**을 확인하세요. 실수로 `App` 폴더를 선택한 경우에도 게임 최상위 폴더를 인식합니다.
 
 **Three Colors에서 게임 실행**
 
@@ -100,9 +100,9 @@ Fate/Grand Order Arcade의 텍스트와 화면 속 글자를 한국어로 옮기
 
 ### 기존 이용자의 업데이트
 
-Three Colors에 **2.0.0**이 설치되어 있으면 위의 **2.1.0 ZIP 두 개**를 새 설치기 폴더에 풀어 기존 게임 폴더를 선택하고 **설치 / 업데이트**를 누르세요. 기존 한글패치를 먼저 제거할 필요는 없습니다.
+Three Colors 순정, 기존 **2.0.0·2.1.0** 또는 제작자 HF4/HF5 적용본은 모두 **2.1.1 ZIP 두 개**를 같은 새 설치기 폴더에 풀어 게임 폴더를 선택하고 **설치 / 업데이트**를 누르세요.
 
-제작자의 누적 `HOTFIX_KH_4`와 한글 호환 보정(r2)이 포함되어 있어 따로 받을 필요가 없습니다. **이미 HF4만 적용했어도 r2를 건너뛰고** 바로 업데이트할 수 있습니다. HF4와 r2를 모두 적용했다면 같은 절차를 따르세요.
+제작자의 누적 `HOTFIX_KH_5`와 한국어 호환 보정이 통합되어 있어, 기존 패치 제거와 별도 HF4/HF5 RAR·r2 설치는 생략할 수 있습니다. 설정 파일이 없으면 같은 설치 기록의 백업이 있는 경우 설치기가 복구합니다.
 
 기존 1.10에서 Three Colors로 **게임 배포본 자체를 바꾸는 경우**에는 기존 패치를 제거한 뒤 전환하거나 새 Three Colors 폴더에 설치하세요. 서로 다른 계열의 패치·관리 기록을 섞지 마세요.
 
@@ -110,11 +110,11 @@ Three Colors에 **2.0.0**이 설치되어 있으면 위의 **2.1.0 ZIP 두 개**
 
 ### 기존 update 1.10 / 11.51 실행
 
-기존 update 1.10 / 내부 11.51에서는 같은 v2.1.0 설치기로 설치한 뒤 **한글 게임 실행**을 누르세요. 이 계열에는 2.0.0의 번역과 실행 방식이 적용됩니다. 마이룸 자막·개념예장 252장·HF4 통합은 Three Colors용입니다. 로컬 서버 자동 시작을 쓸 때는 플랫폼에서 서버를 먼저 켤 필요가 없으며 게임으로 바로 들어갈 수 있습니다.
+기존 update 1.10 / 내부 11.51에서는 같은 v2.1.1 설치기로 설치한 뒤 **한글 게임 실행**을 누르세요. 2.0.0 기반 번역과 이번 출격 이미지 수정이 적용되며 기존 미션 표를 유지합니다. 마이룸 자막·개념예장 추가분·HF5 통합은 Three Colors용입니다. 로컬 서버 자동 시작을 쓸 때는 플랫폼에서 서버를 먼저 켤 필요가 없으며 게임으로 바로 들어갈 수 있습니다.
 
 ### 서버 index.py가 다르다는 오류가 났다면
 
-**Three Colors**에서는 `index.py`도 HF4 업데이트 대상입니다. 설치기가 지원 원본을 확인하면 HF4를 적용하고, 이미 HF4 버전이면 그 파일을 그대로 사용합니다. 오류가 나면 선택한 게임 폴더와 적용한 업데이트를 확인하고, 오류에 표시된 파일명과 해시를 제보해 주세요.
+**Three Colors**에서는 `index.py`도 HF5 업데이트 대상입니다. 설치기가 지원 원본을 확인하면 HF5를 적용하고, 이미 HF5 버전이면 그 파일을 그대로 사용합니다. 오류가 나면 선택한 게임 폴더와 적용한 업데이트를 확인하고, 오류에 표시된 파일명과 해시를 제보해 주세요.
 
 **기존 update 1.10 / 11.51**에서는 한글화 대상 두 함수의 호환성을 확인합니다. 대상 함수와 무관한 수정은 허용하며 서버 파일은 그대로 사용합니다. 서버를 업데이트한 뒤에는 게임·플랫폼·서버를 종료하고 **설치 / 업데이트**를 다시 실행하세요.
 
@@ -128,7 +128,7 @@ Three Colors에 **2.0.0**이 설치되어 있으면 위의 **2.1.0 ZIP 두 개**
 
 ## 상태 확인·제거·중단 복구
 
-설치에 사용한 v2.1.0 설치기에서 같은 게임 폴더를 선택하세요. **상태 확인**에서 설치 버전을 확인하고, 설치가 도중에 끊겼다면 **중단 복구**를 누릅니다. **제거**는 한글 자료를 제거하고 원래 실행 경로를 복원합니다. Three Colors에 적용된 제작자 HF4와 이벤트 기록 옵션은 유지됩니다. 게임 폴더의 `.fgoac-korean`에는 복구에 필요한 기록이 있으니 보관하세요.
+설치에 사용한 v2.1.1 설치기에서 같은 게임 폴더를 선택하세요. **상태 확인**에서 설치 버전을 확인하고, 설치가 도중에 끊겼다면 **중단 복구**를 누릅니다. **제거**는 한글 자료를 제거하고 원래 실행 경로를 복원합니다. Three Colors에 적용된 제작자 HF5와 이벤트 기록 옵션은 유지됩니다. 게임 폴더의 `.fgoac-korean`에는 복구에 필요한 기록이 있으니 보관하세요.
 
 설치기가 관리하던 파일을 다른 도구로 변경하면 보호를 위해 작업을 거부할 수 있습니다. 오류 메시지를 기록하고 제보해 주세요. 강제로 덮어쓰거나 백업 폴더를 지우는 방법을 기본 해결책으로 안내하지 않습니다. 설치·복구 검증 범위는 아래 검사 기록을 확인해 주세요.
 
@@ -137,6 +137,19 @@ Three Colors에 **2.0.0**이 설치되어 있으면 위의 **2.1.0 ZIP 두 개**
 실행을 멈추고 백신 이름, 판정명, 패치 버전, 대상 파일명과 SHA-256을 확인해 주세요. 백신 끄기, 게임 폴더 전체 검사 제외, 경고 무시를 설치 절차로 요구하지 않습니다.
 
 이전 다운로드형 `FGOAC-Korean-Setup.exe`는 2026-10-25에 7/68 탐지가 보고됐으며 원인은 확정되지 않았습니다. 해당 파일은 새 묶음에서 제외합니다. 다른 파일의 과거 0/57 결과나 다른 프로젝트 사례는 새 묶음 전체의 안전성을 증명하지 않습니다. 파일 해시 확인도 악성코드 검사나 제작자 인증을 대신하지 않습니다.
+
+### v2.1.1 VirusTotal 검사 결과
+
+2026년 12월 10일, 2.1.1에서 변경된 자체 Python 코드 4개를 VirusTotal에서 개별 검사했습니다. 검사 보고서의 SHA-256과 최종 배포 파일(서버 코드는 설치 결과)의 해시가 모두 일치했고, **4개 모두 악성·의심 탐지 0건**입니다.
+
+| 파일별 VirusTotal 보고서 | 악성·의심 | 미탐지 | 형식 미지원 | 시간 초과 | 검사 실패 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [engine.py](https://www.virustotal.com/gui/file/8039030d4ee0bad9241ebfc4e26a111200c03bfc9a23a8d8363a28bae3d1d9c0) | 0 | 61 | 11 | 1 | 1 |
+| [release210_support.py](https://www.virustotal.com/gui/file/21ccaa6f367a36c3fe30647c44604960ceba95076ea1c76bcbe8c7b187ad650a) | 0 | 61 | 12 | 0 | 1 |
+| [offline_config.py](https://www.virustotal.com/gui/file/775736b2809692a73c1e1efc5a7a19b5a0c404b52b89102e42d4d3034fea6d23) | 0 | 60 | 13 | 1 | 0 |
+| [fgo_ko_text_bootstrap.py](https://www.virustotal.com/gui/file/1ea29f638768fa9940c413fb36c4c9bd9a370a618017dd7c822a279485b0b507) | 0 | 51 | 12 | 11 | 0 |
+
+2.1.0 당시 검사한 8개 파일의 [개별 보고서](#v210-virustotal-검사-결과)는 해시가 같은 파일에 한해 참고할 수 있습니다. 이번 새 검사는 자체 코드 4개를 대상으로 했으며 제작자 HF5 원본 변경분과 전체 ZIP, Defender 검사 결과는 포함하지 않습니다. 시간 초과·미지원·실패는 미탐지 수와 구분했습니다.
 
 ### v2.1.0 VirusTotal 검사 결과
 
@@ -315,5 +328,5 @@ Fate/Grand Order Arcade 및 관련 명칭·캐릭터·음악·이미지·원문�
 구성품별 저작권과 고지는 [제3자 고지](docs/THIRD_PARTY_NOTICES_KO.md)를 확인하세요. [r002 배포 준비 당시의 검토표](docs/PREPUBLICATION_CHECKLIST_KO.md)는 그 시점의 기록입니다.
 
 
-[배포본별 문서 안내](docs/README.md) · [v2.1.0 릴리스 안내](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v2.1.0) · [이전 v2.0.0 릴리스](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v2.0.0) · [이전 v1.0.3 릴리스](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v1.0.3) · [제보 안내](docs/REPORTING_KO.md)
+[배포본별 문서 안내](docs/README.md) · [v2.1.1 릴리스 안내](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v2.1.1) · [이전 v2.1.0 릴리스](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v2.1.0) · [이전 v2.0.0 릴리스](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v2.0.0) · [이전 v1.0.3 릴리스](https://github.com/HowCanUDoThatToMe/FGOAC-KO/releases/tag/v1.0.3) · [제보 안내](docs/REPORTING_KO.md)
 
